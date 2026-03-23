@@ -1,0 +1,163 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="Why Portland — Portland Can Feed Itself" description="Portland has better growing conditions than the Netherlands — more sun, cheaper power, milder winters. Here's the data.">
+
+  <!-- Hero image -->
+  <div class="rounded-2xl overflow-hidden my-8 shadow-lg">
+    <img
+      src={`${base}images/portland-skyline.jpg`}
+      alt="Portland skyline at dusk, viewed over a reservoir framed by evergreen trees"
+      class="w-full h-64 sm:h-80 object-cover"
+    />
+  </div>
+
+  <section class="py-8 sm:py-12">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="font-heading text-3xl sm:text-4xl font-bold mb-4">Why Portland</h1>
+      <p class="text-xl text-text-secondary mb-10 leading-relaxed">
+        The Netherlands built the world's most productive greenhouse industry in
+        worse growing conditions and with far more expensive energy than Portland
+        has right now.
+      </p>
+    </div>
+  </section>
+
+  <!-- Sunlight -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">
+        <span class="text-accent">42%</span> more sunshine
+      </h2>
+      <p class="text-text-secondary leading-relaxed mb-6">
+        Portland gets 2,341 hours of sunshine per year. The Netherlands gets 1,653.
+        Portland wins every single month &mdash; by 23% in December, by 70% in
+        September. Every hour of natural light is an hour you don't need LEDs.
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm border-collapse">
+          <thead>
+            <tr class="border-b border-border">
+              <th class="text-left py-3 pr-4 font-semibold">Season</th>
+              <th class="text-right py-3 px-4 font-semibold">Portland</th>
+              <th class="text-right py-3 px-4 font-semibold">Netherlands</th>
+              <th class="text-right py-3 pl-4 font-semibold text-accent">Advantage</th>
+            </tr>
+          </thead>
+          <tbody class="text-text-secondary">
+            <tr class="border-b border-border/50">
+              <td class="py-3 pr-4">Winter (Dec–Feb)</td>
+              <td class="text-right py-3 px-4">257 hrs</td>
+              <td class="text-right py-3 px-4">199 hrs</td>
+              <td class="text-right py-3 pl-4 text-accent font-medium">+29%</td>
+            </tr>
+            <tr class="border-b border-border/50">
+              <td class="py-3 pr-4">Spring (Mar–May)</td>
+              <td class="text-right py-3 px-4">683 hrs</td>
+              <td class="text-right py-3 px-4">521 hrs</td>
+              <td class="text-right py-3 pl-4 text-accent font-medium">+31%</td>
+            </tr>
+            <tr class="border-b border-border/50">
+              <td class="py-3 pr-4">Summer (Jun–Aug)</td>
+              <td class="text-right py-3 px-4">922 hrs</td>
+              <td class="text-right py-3 px-4">596 hrs</td>
+              <td class="text-right py-3 pl-4 text-accent font-medium">+55%</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4">Fall (Sep–Nov)</td>
+              <td class="text-right py-3 px-4">482 hrs</td>
+              <td class="text-right py-3 px-4">314 hrs</td>
+              <td class="text-right py-3 pl-4 text-accent font-medium">+53%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Energy -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">
+        <span class="text-accent">One-fifth</span> the energy cost
+      </h2>
+      <p class="text-text-secondary leading-relaxed mb-6">
+        Energy is the make-or-break cost for controlled environment agriculture.
+        Portland's industrial electricity runs about 5.6&cent;/kWh. Dutch growers
+        pay 28&ndash;32&cent;/kWh. Portland's power is 58% renewable hydroelectric
+        &mdash; no fossil fuel dependency.
+      </p>
+      <p class="text-text-secondary leading-relaxed">
+        The Dutch compensated for expensive energy through decades of innovation:
+        combined heat and power systems, thermal screens, heat storage. Portland
+        growers would face a fraction of that cost from day one.
+      </p>
+    </div>
+  </section>
+
+  <!-- Temperature -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">Similar climate, milder winters</h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        Annual average temperatures are nearly identical &mdash; Portland at 52.4&deg;F,
+        the Netherlands at 52&deg;F. But Portland's winters are milder (41.5&deg;F
+        coldest month vs 38.5&deg;F), meaning less energy spent heating greenhouses
+        through the cold months.
+      </p>
+    </div>
+  </section>
+
+  <!-- Other advantages -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-6">What Portland already has</h2>
+      <div class="space-y-4">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-2 rounded-full bg-sage-400"></div>
+          <div>
+            <h3 class="font-semibold mb-1">The Willamette Valley</h3>
+            <p class="text-text-secondary text-sm">One of the most productive agricultural regions in the country, right next door. Existing infrastructure, existing knowledge.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-2 rounded-full bg-sage-400"></div>
+          <div>
+            <h3 class="font-semibold mb-1">Food culture</h3>
+            <p class="text-text-secondary text-sm">Portland already values local, sustainable, direct-to-table. The market for precision-grown local produce exists.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-2 rounded-full bg-sage-400"></div>
+          <div>
+            <h3 class="font-semibold mb-1">A city that needs this</h3>
+            <p class="text-text-secondary text-sm">Food insecurity is real in Portland right now. Local food infrastructure isn't an amenity &mdash; it's a necessity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Honest framing -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">The honest summary</h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        Portland has the hardware advantages. The Netherlands has the software
+        advantages &mdash; the relationships, institutions, knowledge networks,
+        and policy that made the hardware work.
+      </p>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        But Portland is already building cooperative infrastructure &mdash; in
+        small communities, in electricity sovereignty efforts, in water
+        purification. The impulse is proven here. It just hasn't reached food yet.
+      </p>
+      <p class="text-text-secondary leading-relaxed mb-8">
+        <a href={`${base}the-missing-piece/`} class="text-accent underline hover:text-accent-hover">That's the layer we're building.</a>
+      </p>
+    </div>
+  </section>
+
+</BaseLayout>

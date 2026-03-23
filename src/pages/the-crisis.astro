@@ -1,0 +1,177 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="The Crisis — Portland Can Feed Itself" description="The global fertilizer supply chain just broke. One-third of fertilizer trade through the Strait of Hormuz — halted. This year's food is already affected.">
+
+  <!-- Hero image -->
+  <div class="rounded-2xl overflow-hidden my-8 shadow-lg">
+    <img
+      src={`${base}images/dry-farmland.jpg`}
+      alt="Corn growing in cracked, dry soil — conventional agriculture under stress"
+      class="w-full h-64 sm:h-80 object-cover"
+    />
+  </div>
+
+  <section class="py-8 sm:py-12">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="font-heading text-3xl sm:text-4xl font-bold mb-4">The Crisis</h1>
+      <p class="text-xl text-text-secondary mb-4 leading-relaxed">
+        The global fertilizer supply chain just broke. This isn't a projection
+        &mdash; this is already affecting this year's food.
+      </p>
+    </div>
+  </section>
+
+  <!-- What happened -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">What happened</h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        War in the Middle East has halted a significant portion of global fertilizer
+        production and trade. The Strait of Hormuz &mdash; which handles one-third of
+        global fertilizer trade &mdash; is near-closure. This is not a price spike.
+        This is a structural break in the input chain that conventional agriculture
+        depends on.
+      </p>
+      <p class="text-text-secondary leading-relaxed">
+        The disruption is hitting during spring planting season worldwide. Recovery
+        depends on rebuilding Middle Eastern infrastructure, which will take years.
+      </p>
+    </div>
+  </section>
+
+  <!-- Key numbers -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-6">The numbers</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <p class="text-3xl font-heading font-bold text-accent mb-1">49%</p>
+          <p class="text-text-secondary text-sm">of global urea exports come from countries exposed to Persian Gulf disruptions</p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <p class="text-3xl font-heading font-bold text-accent mb-1">~30%</p>
+          <p class="text-text-secondary text-sm">of global ammonia exports from the same region</p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <p class="text-3xl font-heading font-bold text-accent mb-1">+35%</p>
+          <p class="text-text-secondary text-sm">urea price surge to three-year highs</p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <p class="text-3xl font-heading font-bold text-accent mb-1">97%</p>
+          <p class="text-text-secondary text-sm">of US potassium is imported</p>
+        </div>
+
+      </div>
+      <p class="text-text-muted text-sm mt-6">
+        QatarEnergy declared force majeure on urea and ammonia production.
+        Nutrien's Trinidad operations halted. Phosphate markets facing tight
+        supplies. Market participants described conditions as "scary."
+      </p>
+    </div>
+  </section>
+
+  <!-- Global cascade -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">This is global</h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        India had 500,000 tonnes of fertilizer due from the Arab Gulf by March 31
+        for monsoon season planting &mdash; now uncertain. Europe faces double
+        pressure from rising prices and carbon border costs. Brazil is losing
+        cargoes to higher-priced markets. Australia has vessel delays on both
+        coasts.
+      </p>
+      <p class="text-text-secondary leading-relaxed">
+        In the US, spring planting is underway. The Corn Belt begins in late April.
+        Fifty percent of nitrogen for corn is applied in spring. Farmers don't have
+        what they need.
+      </p>
+    </div>
+  </section>
+
+  <!-- Why this matters for the project -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">What this means</h2>
+
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full text-sm border-collapse">
+          <thead>
+            <tr class="border-b border-border">
+              <th class="text-left py-3 pr-4 font-semibold">Conventional agriculture</th>
+              <th class="text-left py-3 pl-4 font-semibold text-sage-600 dark:text-sage-400">Precision greenhouse model</th>
+            </tr>
+          </thead>
+          <tbody class="text-text-secondary">
+            <tr class="border-b border-border/50">
+              <td class="py-3 pr-4">Depends on petrochemical fertilizer</td>
+              <td class="py-3 pl-4 text-sage-700 dark:text-sage-300">97% fewer chemicals</td>
+            </tr>
+            <tr class="border-b border-border/50">
+              <td class="py-3 pr-4">Massive water inputs</td>
+              <td class="py-3 pl-4 text-sage-700 dark:text-sage-300">90% less water</td>
+            </tr>
+            <tr class="border-b border-border/50">
+              <td class="py-3 pr-4">~1x yield per acre</td>
+              <td class="py-3 pl-4 text-sage-700 dark:text-sage-300">10x yield (greenhouse), 1,500x (vertical)</td>
+            </tr>
+            <tr class="border-b border-border/50">
+              <td class="py-3 pr-4">Global supply chain dependent</td>
+              <td class="py-3 pl-4 text-sage-700 dark:text-sage-300">Local, closed-loop systems</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4">Seasonal, weather-dependent</td>
+              <td class="py-3 pl-4 text-sage-700 dark:text-sage-300">Year-round production</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Honest caveat -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">An honest note</h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        A new greenhouse cooperative won't produce food for one to three years.
+        This crisis demonstrates <em>why</em> local food infrastructure is necessary
+        &mdash; it doesn't mean we can respond to it in real time.
+      </p>
+      <p class="text-text-secondary leading-relaxed mb-8">
+        The honest pitch is resilience against the next disruption, not a fix for
+        this one. Every future crisis will hit us the same way unless we build
+        something different. The best time to start was ten years ago. The second
+        best time is now.
+      </p>
+      <div class="text-center">
+        <a
+          href={`${base}get-involved/`}
+          class="inline-block bg-accent text-white font-medium px-8 py-3 rounded-lg hover:bg-accent-hover transition-colors duration-300"
+        >
+          Help Build Something Different
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sources -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-lg font-semibold mb-3 text-text-muted">Sources</h2>
+      <ul class="text-sm text-text-muted space-y-1">
+        <li>American Farm Bureau Federation &mdash; "Middle East Tensions Raise Spring Planting Concerns"</li>
+        <li>The Fertilizer Institute &mdash; "Fertilizer and the Middle East Conflict"</li>
+        <li>World Fertilizer &mdash; "Middle East Conflict Strains Fertilizer Supply Chains" (March 2026)</li>
+      </ul>
+    </div>
+  </section>
+
+</BaseLayout>

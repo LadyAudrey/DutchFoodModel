@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const allResearch = await getCollection('research');
+
+const categories = [
+  { id: 'dutch-model', label: 'The Dutch Model', description: 'What the Netherlands built — and how they built it.' },
+  { id: 'portland', label: "Portland's Advantages", description: 'Why Portland is a better climate for this technology than the country that invented it.' },
+  { id: 'crisis', label: 'The 2026 Crisis', description: 'The fertilizer and energy disruptions that make local food infrastructure urgent.' },
+  { id: 'technology', label: 'Technology', description: 'Emerging tools that compound Portland\'s structural advantages.' },
+];
+
+const base = import.meta.env.BASE_URL;
+const grouped = categories.map(cat => ({
+  ...cat,
+  articles: allResearch
+    .filter(a => a.data.category === cat.id)
+    .sort((a, b) => a.data.order - b.data.order),
+}));
+---
+
+<BaseLayout title="Research — Portland Can Feed Itself">
+
+  <section class="py-12 sm:py-16">
+    <h1 class="font-heading text-4xl sm:text-5xl font-bold text-text mb-4">Research</h1>
+    <p class="text-xl text-text-secondary max-w-3xl leading-relaxed mb-4">
+      The data behind the project. Every claim has sources. Where numbers conflict,
+      ranges are given. Where we're uncertain, we say so.
+    </p>
+    <p class="text-text-muted text-sm">
+      Research compiled March 2026 by Audrey and Claude.
+    </p>
+  </section>
+
+  {grouped.map(cat => (
+    <section id={cat.id} class="py-8 border-t border-border">
+      <h2 class="font-heading text-2xl sm:text-3xl font-semibold mb-2">{cat.label}</h2>
+      <p class="text-text-muted mb-6">{cat.description}</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        {cat.articles.map(article => (
+          <a
+            href={`${base}research/${article.slug}/`}
+            class="group block p-6 rounded-xl border border-border bg-surface hover:bg-surface-hover hover:border-accent transition-all duration-300"
+          >
+            <h3 class="font-heading text-lg font-semibold mb-2 group-hover:text-accent transition-colors">
+              {article.data.title}
+            </h3>
+            <p class="text-text-muted text-sm leading-relaxed">
+              {article.data.description}
+            </p>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <section class="py-12 text-center border-t border-border">
+    <p class="text-text-secondary mb-6 max-w-xl mx-auto">
+      This research is ongoing. If something here is wrong or outdated, that matters —
+      <a href={`${base}get-involved/`} class="text-accent hover:text-accent-hover underline">get in touch</a>.
+    </p>
+  </section>
+
+</BaseLayout>

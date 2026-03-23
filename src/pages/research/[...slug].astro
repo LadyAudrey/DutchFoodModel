@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const research = await getCollection('research');
+  return research.map(entry => ({
+    params: { slug: entry.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await entry.render();
+
+const allResearch = await getCollection('research');
+
+// Articles in the same category (excluding this one)
+const related = allResearch
+  .filter(a => a.data.category === entry.data.category && a.slug !== entry.slug)
+  .sort((a, b) => a.data.order - b.data.order);
+
+// One article from each other category for broader cross-links
+const otherCategories = [...new Set(allResearch.map(a => a.data.category))]
+  .filter(c => c !== entry.data.category);
+const crossLinks = otherCategories
+  .map(cat => allResearch.find(a => a.data.category === cat))
+  .filter(Boolean)
+  .sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout title={entry.data.title}>
+
+  <article class="py-8 sm:py-12">
+    <!-- Hero image -->
+    {entry.data.image && (
+      <div class="rounded-2xl overflow-hidden mb-8 shadow-lg">
+        <img
+          src={`${import.meta.env.BASE_URL}images/${entry.data.image}`}
+          alt={entry.data.imageAlt || entry.data.title}
+          class="w-full h-64 sm:h-80 object-cover"
+        />
+      </div>
+    )}
+
+    <!-- Breadcrumb -->
+    <nav class="mb-8 text-sm text-text-muted">
+      <a href={`${import.meta.env.BASE_URL}research/`} class="text-accent hover:text-accent-hover">Research</a>
+      <span class="mx-2">/</span>
+      <span>{entry.data.categoryLabel}</span>
+    </nav>
+
+    <!-- Article content -->
+    <div class="prose text-text-secondary">
+      <Content />
+    </div>
+
+    <!-- Related research -->
+    {(related.length > 0 || crossLinks.length > 0) && (
+      <aside class="mt-16 pt-8 border-t border-border">
+        {related.length > 0 && (
+          <div class="mb-8">
+            <h2 class="font-heading text-xl font-semibold mb-4">
+              More in {entry.data.categoryLabel}
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {related.map(article => (
+                <a
+                  href={`${import.meta.env.BASE_URL}research/${article.slug}/`}
+                  class="group block p-5 rounded-xl border border-border bg-surface hover:bg-surface-hover hover:border-accent transition-all duration-300"
+                >
+                  <h3 class="font-heading text-base font-semibold mb-1 group-hover:text-accent transition-colors">
+                    {article.data.title}
+                  </h3>
+                  <p class="text-text-muted text-sm">{article.data.description}</p>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {crossLinks.length > 0 && (
+          <div>
+            <h2 class="font-heading text-xl font-semibold mb-4">
+              Explore other areas
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {crossLinks.map(article => (
+                <a
+                  href={`${import.meta.env.BASE_URL}research/${article.slug}/`}
+                  class="group block p-5 rounded-xl border border-border bg-surface hover:bg-surface-hover hover:border-accent transition-all duration-300"
+                >
+                  <p class="text-xs text-accent font-medium mb-1">{article.data.categoryLabel}</p>
+                  <h3 class="font-heading text-base font-semibold group-hover:text-accent transition-colors">
+                    {article.data.title}
+                  </h3>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <div class="mt-8 text-center">
+          <a href={`${import.meta.env.BASE_URL}research/`} class="text-accent hover:text-accent-hover text-sm font-medium">
+            &larr; All Research
+          </a>
+        </div>
+      </aside>
+    )}
+  </article>
+
+</BaseLayout>

@@ -1,0 +1,220 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+const full = `${base}research/hobby-greenhouse-dutch-model/`;
+---
+
+<BaseLayout title="Portland Can Feed Itself — Research">
+
+  <!-- Lead -->
+  <section class="py-10 sm:py-16">
+    <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-text mb-6 leading-tight">
+      Portland Can Feed Itself
+    </h1>
+    <p class="text-lg sm:text-xl text-text-secondary max-w-2xl leading-relaxed mb-4">
+      The Netherlands — smaller than West Virginia — became the world's
+      second-largest food exporter. Not with better land. With better
+      <em>data</em>, shared across growers for sixty years.
+    </p>
+    <p class="text-lg sm:text-xl text-text-secondary max-w-2xl leading-relaxed mb-4">
+      Portland has cheaper energy, more sun, milder winters, and
+      the Willamette Valley next door. What's missing is the relational
+      infrastructure that made Dutch precision agriculture work.
+    </p>
+    <p class="text-lg sm:text-xl text-text-secondary max-w-2xl leading-relaxed">
+      This is research toward building that. Community-owned. Not venture-backed.
+    </p>
+  </section>
+
+  <!-- Blockquote highlight -->
+  <section class="py-8 border-t border-border">
+    <blockquote class="max-w-3xl mx-auto border-l-4 border-accent pl-6 py-2">
+      <p class="text-lg sm:text-xl text-text leading-relaxed font-medium mb-3">
+        The most "Dutch" thing you can do at any budget is measure and log everything.
+      </p>
+      <p class="text-text-secondary leading-relaxed">
+        The equipment scales with money. The discipline scales with commitment.
+        A $1K Bato bucket setup with a notebook and a pH pen is closer to the
+        Dutch model than a $50K container farm where nobody checks the numbers.
+      </p>
+    </blockquote>
+  </section>
+
+  <!-- Tier cards -->
+  <section class="py-10 border-t border-border">
+    <h2 class="font-heading text-2xl sm:text-3xl font-semibold mb-3">
+      How Dutch can you get on a real budget?
+    </h2>
+    <p class="text-text-secondary mb-8 max-w-2xl">
+      Four tiers from learning setup to automated greenhouse. Every tier can
+      be built with <strong class="text-text">steel cattle panels + salvaged windows</strong>
+      — plastic-free, community-sourced, cheaper than kit greenhouses.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl">
+
+      <a href={`${full}#tier-1-1000--learning-the-language`} class="group block p-6 rounded-xl border border-border bg-surface hover:bg-surface-hover hover:border-accent transition-all duration-300">
+        <p class="text-sm text-accent font-semibold mb-1">~$550–950</p>
+        <h3 class="font-heading text-lg font-semibold mb-2 group-hover:text-accent transition-colors">
+          Tier 1 — Learning the Language
+        </h3>
+        <p class="text-text-muted text-sm mb-2">~100 sq ft &middot; cattle panel hoop house &middot; 4–6 Bato buckets</p>
+        <p class="text-text-secondary text-sm">
+          Substrate growing, recirculating nutrients, hand-measured pH and EC.
+          A classroom, not a farm — but enough to speak the language.
+        </p>
+      </a>
+
+      <a href={`${full}#tier-2-2500--small-greenhouse-real-data`} class="group block p-6 rounded-xl border border-border bg-surface hover:bg-surface-hover hover:border-accent transition-all duration-300">
+        <p class="text-sm text-accent font-semibold mb-1">~$1,700–2,500</p>
+        <h3 class="font-heading text-lg font-semibold mb-2 group-hover:text-accent transition-colors">
+          Tier 2 — Small Greenhouse, Real Data
+        </h3>
+        <p class="text-text-muted text-sm mb-2">~100–190 sq ft &middot; WiFi sensors &middot; compost tea trial</p>
+        <p class="text-text-secondary text-sm">
+          Digital monitoring with data logging. Side-by-side hydro vs.
+          compost tea comparison. You're collecting the same <em>kind</em>
+          of data commercial operations use.
+        </p>
+      </a>
+
+      <a href={`${full}#tier-3-5000--precision-greenhouse`} class="group block p-6 rounded-xl border border-border bg-surface hover:bg-surface-hover hover:border-accent transition-all duration-300">
+        <p class="text-sm text-accent font-semibold mb-1">~$3,500–5,000</p>
+        <h3 class="font-heading text-lg font-semibold mb-2 group-hover:text-accent transition-colors">
+          Tier 3 — Precision Greenhouse
+        </h3>
+        <p class="text-text-muted text-sm mb-2">~160–280 sq ft &middot; cloud monitoring &middot; climate control &middot; year-round</p>
+        <p class="text-text-secondary text-sm">
+          All six Dutch principles at hobby scale. Automated irrigation,
+          continuous monitoring, supplemental lighting, compost heating.
+          The approach is Dutch. The scale isn't.
+        </p>
+      </a>
+
+      <a href={`${full}#tier-4-10000--automated--expanding`} class="group block p-6 rounded-xl border border-border bg-surface hover:bg-surface-hover hover:border-accent transition-all duration-300">
+        <p class="text-sm text-accent font-semibold mb-1">~$7,000–10,000</p>
+        <h3 class="font-heading text-lg font-semibold mb-2 group-hover:text-accent transition-colors">
+          Tier 4 — Automated & Expanding
+        </h3>
+        <p class="text-text-muted text-sm mb-2">~200–400+ sq ft &middot; auto nutrient dosing &middot; solar option</p>
+        <p class="text-text-secondary text-sm">
+          The system manages nutrients; you manage strategy.
+          Automated dosing is the single biggest step toward how real
+          Dutch operations run.
+        </p>
+      </a>
+
+    </div>
+
+    <p class="mt-6 text-sm">
+      <a href={full} class="text-accent hover:text-accent-hover font-medium">
+        Read the full breakdown with equipment lists, pricing, and honest notes &rarr;
+      </a>
+    </p>
+  </section>
+
+  <!-- Key topics -->
+  <section class="py-10 border-t border-border">
+    <h2 class="font-heading text-2xl sm:text-3xl font-semibold mb-8">
+      Key questions this research explores
+    </h2>
+
+    <div class="space-y-8 max-w-3xl">
+
+      <div>
+        <h3 class="font-heading text-lg font-semibold mb-2">
+          <a href={`${full}#urea-the-nitrogen-cycle-and-why-it-matters`} class="text-accent hover:text-accent-hover">
+            Why the fertilizer crisis matters — and what replaces urea
+          </a>
+        </h3>
+        <p class="text-text-secondary leading-relaxed">
+          Industrial urea consumes 3–5% of the world's natural gas. When that
+          supply chain breaks, conventional agriculture has no backup. Closed-loop
+          systems do: fish waste, composted legumes, and worm castings all
+          produce nitrogen from biological sources — no gas required.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-heading text-lg font-semibold mb-2">
+          <a href={`${full}#compost-tea--whats-in-it-and-why-it-matters`} class="text-accent hover:text-accent-hover">
+            Compost tea — can it replace hydroponic nutrients?
+          </a>
+        </h3>
+        <p class="text-text-secondary leading-relaxed">
+          Values-aligned and supply-chain-independent, but genuinely experimental
+          at commercial scale. Growing legumes and composting them — including
+          nitrogen-fixing root nodules — creates a nitrogen source from air.
+          The side-by-side trial is designed to test whether the precision
+          tradeoff is acceptable.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-heading text-lg font-semibold mb-2">
+          <a href={`${full}#portland-specific-advantages-at-hobby-scale`} class="text-accent hover:text-accent-hover">
+            Why Portland specifically
+          </a>
+        </h3>
+        <p class="text-text-secondary leading-relaxed">
+          Cheap hydroelectric power (~$0.09–0.12/kWh). Mild winters that
+          need frost protection, not heating. Eight-month outdoor growing
+          season that a greenhouse extends to twelve. A food culture that
+          already pays a premium for local. The advantages are structural,
+          not theoretical.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-heading text-lg font-semibold mb-2">
+          <a href={`${full}#structure-200400`} class="text-accent hover:text-accent-hover">
+            Building without plastic
+          </a>
+        </h3>
+        <p class="text-text-secondary leading-relaxed">
+          Polycarbonate is plastic #7 (BPA-containing, petroleum-derived,
+          not recyclable). Every tier in this research can be built with
+          steel cattle panel frames and salvaged windows instead — plastic-free,
+          cheaper, community-sourced.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Where this stands -->
+  <section class="py-10 border-t border-border">
+    <div class="max-w-3xl">
+      <h2 class="font-heading text-2xl sm:text-3xl font-semibold mb-4">
+        Where this stands
+      </h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        This is early-stage research, not a finished plan. A small greenhouse
+        proof of concept is starting this spring. The research is real. The
+        next step is conversations — with people already farming in the
+        Willamette Valley, with co-ops and land trusts, with anyone who's
+        been doing this work longer than we have.
+      </p>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        The goal is connection, not instruction. We're looking for what
+        Portland's growing community already knows and what it needs —
+        not arriving with answers.
+      </p>
+      <p class="text-text-secondary leading-relaxed">
+        <em>Research compiled March 2026.</em>
+      </p>
+    </div>
+  </section>
+
+  <!-- Background research link -->
+  <section class="py-8 border-t border-border text-center">
+    <p class="text-text-secondary mb-4">Background research on the Dutch model, Portland's climate, and the 2026 crisis:</p>
+    <a
+      href={`${base}research/`}
+      class="inline-block text-accent hover:text-accent-hover font-medium"
+    >
+      Browse all research articles &rarr;
+    </a>
+  </section>
+
+</BaseLayout>

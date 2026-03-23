@@ -1,0 +1,203 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="What Already Exists — Portland Can Feed Itself" description="Portland's growing scene, the PNW landscape, and the gap nobody has filled yet.">
+
+  <!-- Hero image -->
+  <div class="rounded-2xl overflow-hidden my-8 shadow-lg">
+    <img
+      src={`${base}images/greenhouse-interior.jpg`}
+      alt="Interior of a commercial greenhouse filled with rows of leafy greens"
+      class="w-full h-64 sm:h-80 object-cover"
+    />
+  </div>
+
+  <section class="py-8 sm:py-12">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="font-heading text-3xl sm:text-4xl font-bold mb-4">What Already Exists</h1>
+      <p class="text-xl text-text-secondary mb-4 leading-relaxed">
+        Portland has vertical farms, container operations, cooperative farms, and
+        university research programs. What it doesn't have is a single Dutch-style
+        precision greenhouse.
+      </p>
+    </div>
+  </section>
+
+  <!-- The gap -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">The gap</h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        There are no Dutch-style high-tech greenhouses operating in Oregon or
+        Washington. The region is absent from the major US greenhouse produce
+        corridor. The nearest large-scale operation is Windset Farms in Delta, BC
+        &mdash; 92 acres of greenhouse vegetable production, the largest LED-lit
+        greenhouse in Western North America.
+      </p>
+      <p class="text-text-secondary leading-relaxed">
+        Portland's vertical farm scene is microgreens-focused and small-scale.
+        These are potential collaborators, not competitors.
+      </p>
+    </div>
+  </section>
+
+  <!-- Active operations -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-6">Growing in Portland</h2>
+      <div class="space-y-6">
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <h3 class="font-semibold mb-1">Nexgarden Farms</h3>
+          <p class="text-text-muted text-xs mb-2">South Waterfront, Portland</p>
+          <p class="text-text-secondary text-sm">
+            Shipping container hydroponic farm growing microgreens. Sells at PSU
+            and King Farmers Markets, People's Food Co-op, Food Front, Rubinette
+            Produce. 99% less water, no pesticides.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <h3 class="font-semibold mb-1">Forward Greens</h3>
+          <p class="text-text-muted text-xs mb-2">Vancouver, WA (Portland metro)</p>
+          <p class="text-text-secondary text-sm">
+            Most commercially scaled operation in the metro area. Founded 2017.
+            Grows leafy greens and microgreens. Distributed at Safeway, Albertsons,
+            Whole Foods, New Seasons, Zupan's across Oregon and Southern Washington.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <h3 class="font-semibold mb-1">Intentional Harvest Vertical Farms</h3>
+          <p class="text-text-muted text-xs mb-2">Portland & Vancouver, WA</p>
+          <p class="text-text-secondary text-sm">
+            Year-round indoor microgreens farm supplying restaurants. Mission
+            explicitly about dismantling industrial farming and building localized
+            food systems.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="mt-6 p-5 rounded-xl border border-terracotta-200 dark:border-terracotta-800 bg-terracotta-50/50 dark:bg-terracotta-950/30">
+        <h3 class="font-semibold mb-1 text-terracotta-700 dark:text-terracotta-400">Cautionary tale: Strata Farms</h3>
+        <p class="text-text-secondary text-sm">
+          Retrofitted a garage into a vertical farm. Closed after about two years
+          because getting produce to buyers at competitive prices proved too
+          difficult. <strong>Lesson:</strong> the model has to either access markets
+          that value locality enough to pay a premium, or achieve enough scale to
+          compete on cost.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cooperative farming -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-6">Cooperative farming in the PNW</h2>
+      <div class="space-y-6">
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <h3 class="font-semibold mb-1">Our Table Cooperative</h3>
+          <p class="text-text-muted text-xs mb-2">Sherwood, OR &mdash; 15 miles south of Portland</p>
+          <p class="text-text-secondary text-sm">
+            The closest thing to this project's vision already operating.
+            Multi-stakeholder cooperative of workers, producers, and consumers.
+            58-acre organic farm backed by a nonprofit land trust. On-farm
+            grocery, events, farm-to-table dinners. Operating since 2013.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <h3 class="font-semibold mb-1">Oregon Sustainable Agriculture Land Trust (OSALT)</h3>
+          <p class="text-text-secondary text-sm">
+            Founded 1995. Holds seven pieces of agricultural land in perpetuity.
+            Runs the Urban Farm Collective with a barter economy: one hour equals
+            one "barter buck."
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-bg-secondary border border-border">
+          <h3 class="font-semibold mb-1">Oregon Farm Corps</h3>
+          <p class="text-text-secondary text-sm">
+            Runs a Collaborative Farming Initiative with extensive resources on
+            worker cooperatives, multi-member LLCs, equipment sharing, and farm
+            incubators. Programs in Portland Metro, Rogue Valley, and Willamette Valley.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- University research -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-6">Research connections</h2>
+      <div class="space-y-4">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-2 rounded-full bg-stream-400"></div>
+          <div>
+            <h3 class="font-semibold mb-1">Oregon State University</h3>
+            <p class="text-text-secondary text-sm">CEA continuing education course. 93,000 sq ft West Greenhouse research facility. North Willamette Research and Extension Center.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-2 rounded-full bg-stream-400"></div>
+          <div>
+            <h3 class="font-semibold mb-1">Washington State University</h3>
+            <p class="text-text-secondary text-sm">SKY HIGH consortium &mdash; 18-organization collaboration led by Wageningen University (Netherlands). A direct bridge to Dutch research infrastructure.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-2 rounded-full bg-stream-400"></div>
+          <div>
+            <h3 class="font-semibold mb-1">UC Davis</h3>
+            <p class="text-text-secondary text-sm">Strongest West Coast aquaponics research. 3,000 sq ft decoupled aquaponics greenhouse, algae/livestock-feed work, commercial outreach.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key takeaways -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">Key takeaways</h2>
+      <ol class="space-y-3 text-text-secondary">
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sage-200 dark:bg-sage-800 text-sage-800 dark:text-sage-200 text-xs font-semibold flex items-center justify-center">1</span>
+          <span>The Dutch-style greenhouse gap in Oregon is real &mdash; nobody is doing this here yet</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sage-200 dark:bg-sage-800 text-sage-800 dark:text-sage-200 text-xs font-semibold flex items-center justify-center">2</span>
+          <span>Portland's existing growers are potential collaborators, not competitors</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sage-200 dark:bg-sage-800 text-sage-800 dark:text-sage-200 text-xs font-semibold flex items-center justify-center">3</span>
+          <span>Our Table Cooperative in Sherwood is structurally close to this vision &mdash; a potential partner and mentor, 15 miles away</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sage-200 dark:bg-sage-800 text-sage-800 dark:text-sage-200 text-xs font-semibold flex items-center justify-center">4</span>
+          <span>WSU's connection to Wageningen via SKY HIGH is a bridge to Dutch research</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sage-200 dark:bg-sage-800 text-sage-800 dark:text-sage-200 text-xs font-semibold flex items-center justify-center">5</span>
+          <span>Strata Farms' failure confirms: secure buyers first, don't compete on price alone</span>
+        </li>
+      </ol>
+      <div class="mt-10 text-center">
+        <a
+          href={`${base}the-missing-piece/`}
+          class="inline-block bg-accent text-white font-medium px-8 py-3 rounded-lg hover:bg-accent-hover transition-colors duration-300"
+        >
+          What's Still Missing
+        </a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

@@ -1,0 +1,103 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    './src/pages/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}',
+    './src/layouts/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}',
+    './src/components/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}',
+  ],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        // === Raw palette scales ===
+        sage: {
+          50:  '#f2f7f2',
+          100: '#e0ede0',
+          200: '#c2dbc2',
+          300: '#97c097',
+          400: '#6ea46e',
+          500: '#518a51',
+          600: '#417141',
+          700: '#345934',
+          800: '#294529',
+          900: '#1f331f',
+          950: '#122012',
+        },
+        terracotta: {
+          50:  '#fdf5f0',
+          100: '#fae8d8',
+          200: '#f2ccad',
+          300: '#e5a97a',
+          400: '#d4864d',
+          500: '#c06e35',
+          600: '#a75a2b',
+          700: '#854724',
+          800: '#67371d',
+          900: '#4d2a17',
+          950: '#2e180e',
+        },
+        stream: {
+          50:  '#f0f5fa',
+          100: '#dde9f3',
+          200: '#bdd4e8',
+          300: '#93b9d6',
+          400: '#6a9ec2',
+          500: '#4d84ab',
+          600: '#3b6b8f',
+          700: '#315673',
+          800: '#2b465d',
+          900: '#26394c',
+          950: '#182430',
+        },
+        loam: {
+          50:  '#faf8f4',
+          100: '#f3efe6',
+          200: '#e6ddd0',
+          300: '#d4c7b4',
+          400: '#bfad95',
+          500: '#aa957c',
+          600: '#8d7a65',
+          700: '#726150',
+          800: '#5b4d3f',
+          900: '#4a3f34',
+          950: '#29221c',
+        },
+
+        // === Semantic tokens (via CSS custom properties) ===
+        bg:             'var(--color-bg)',
+        'bg-secondary': 'var(--color-bg-secondary)',
+        'bg-accent':    'var(--color-bg-accent)',
+        'bg-muted':     'var(--color-bg-muted)',
+        text:           'var(--color-text)',
+        'text-secondary': 'var(--color-text-secondary)',
+        'text-muted':     'var(--color-text-muted)',
+        accent:         'var(--color-accent)',
+        'accent-hover': 'var(--color-accent-hover)',
+        border:         'var(--color-border)',
+        surface:        'var(--color-surface)',
+        'surface-hover': 'var(--color-surface-hover)',
+        'tag-bg':       'var(--color-tag-bg)',
+        'tag-text':     'var(--color-tag-text)',
+      },
+      fontFamily: {
+        sans: ['Outfit', 'system-ui', 'sans-serif'],
+        script: ['"Great Vibes"', 'cursive'],
+        heading: ['Lora', 'Georgia', 'serif'],
+        serif: ['Lora', 'Georgia', 'serif'],
+        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+      },
+      backgroundImage: {
+        'gradient-warm': 'var(--gradient-warm)',
+        'gradient-deep': 'var(--gradient-deep)',
+      },
+      typography: {
+        DEFAULT: {
+          css: {
+            maxWidth: '72ch',
+          },
+        },
+      },
+    },
+  },
+  plugins: [],
+};

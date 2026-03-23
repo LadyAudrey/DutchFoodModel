@@ -1,0 +1,149 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="Get Involved — Portland Can Feed Itself" description="We're looking for people who care about local food, cooperative models, and building something real in Portland.">
+
+  <!-- Hero image -->
+  <div class="rounded-2xl overflow-hidden my-8 shadow-lg">
+    <img
+      src={`${base}images/hands-soil-seeds.jpg`}
+      alt="Hands holding rich soil and seeds — the work starts here"
+      class="w-full h-64 sm:h-80 object-cover"
+    />
+  </div>
+
+  <section class="py-8 sm:py-12">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="font-heading text-3xl sm:text-4xl font-bold mb-4">Get Involved</h1>
+      <p class="text-xl text-text-secondary leading-relaxed">
+        This is early. The research is real, the need is now, and the next step
+        is a conversation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Who we are -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-4">Who's behind this</h2>
+      <p class="text-text-secondary leading-relaxed mb-4">
+        My name is Audrey. I'm a builder and a dreamer &mdash; I write code, I study
+        systems, and when I saw what the Dutch were doing with precision agriculture,
+        I couldn't stop thinking about what it could look like here in Portland.
+      </p>
+      <p class="text-text-secondary leading-relaxed">
+        I don't have all the answers. I have good research, a small proof of concept
+        starting this spring, and the conviction that Portland has the right
+        ingredients if the right people come together.
+      </p>
+    </div>
+  </section>
+
+  <!-- Where things stand -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-6">Where things stand</h2>
+      <div class="space-y-4">
+        <div class="flex gap-4 items-start">
+          <div class="flex-shrink-0 mt-1 w-5 h-5 rounded-full bg-sage-400 flex items-center justify-center">
+            <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <p class="text-text-secondary">Research compiled &mdash; climate data, economics, existing operations, risk analysis</p>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="flex-shrink-0 mt-1 w-5 h-5 rounded-full bg-sage-400 flex items-center justify-center">
+            <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <p class="text-text-secondary">Proof of concept site secured &mdash; a friend offered land and labor</p>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="flex-shrink-0 mt-1 w-5 h-5 rounded-full bg-terracotta-400 flex items-center justify-center">
+            <div class="w-2 h-2 rounded-full bg-white"></div>
+          </div>
+          <p class="text-text-secondary">Setting up 2-bucket Bato system this spring &mdash; one hydro, one soil, comparing side by side</p>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="flex-shrink-0 mt-1 w-5 h-5 rounded-full border-2 border-border flex items-center justify-center">
+          </div>
+          <p class="text-text-muted">Building community &mdash; identifying partners, skills, shared commitment</p>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="flex-shrink-0 mt-1 w-5 h-5 rounded-full border-2 border-border flex items-center justify-center">
+          </div>
+          <p class="text-text-muted">Cooperative governance research &mdash; what model fits Portland</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What we need -->
+  <section class="py-8 border-t border-border">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl font-semibold mb-6">People we'd love to hear from</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+        <div class="p-4 rounded-lg bg-bg-secondary border border-border">
+          <h3 class="font-semibold text-sm mb-1">Greenhouse growers</h3>
+          <p class="text-text-muted text-sm">What actually grows here, what sells, what surprised you</p>
+        </div>
+
+        <div class="p-4 rounded-lg bg-bg-secondary border border-border">
+          <h3 class="font-semibold text-sm mb-1">Urban agriculture folks</h3>
+          <p class="text-text-muted text-sm">Container farms, vertical systems, hydroponics, aquaponics</p>
+        </div>
+
+        <div class="p-4 rounded-lg bg-bg-secondary border border-border">
+          <h3 class="font-semibold text-sm mb-1">Cooperative organizers</h3>
+          <p class="text-text-muted text-sm">Governance models, failure modes, what actually works</p>
+        </div>
+
+        <div class="p-4 rounded-lg bg-bg-secondary border border-border">
+          <h3 class="font-semibold text-sm mb-1">Food distributors</h3>
+          <p class="text-text-muted text-sm">Restaurant supply, co-op buyers, farmers market operators</p>
+        </div>
+
+        <div class="p-4 rounded-lg bg-bg-secondary border border-border">
+          <h3 class="font-semibold text-sm mb-1">Policy people</h3>
+          <p class="text-text-muted text-sm">Permitting, zoning, Oregon agriculture policy, grant writers</p>
+        </div>
+
+        <div class="p-4 rounded-lg bg-bg-secondary border border-border">
+          <h3 class="font-semibold text-sm mb-1">Community builders</h3>
+          <p class="text-text-muted text-sm">Anyone who cares about local food and wants to help figure this out</p>
+        </div>
+
+      </div>
+      <p class="text-text-secondary mt-6 text-sm">
+        We especially want to hear from people who've tried things like this and
+        can tell us what we're not seeing yet.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="py-10 border-t border-border">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="font-heading text-2xl sm:text-3xl font-semibold mb-4">Let's talk</h2>
+      <p class="text-text-secondary leading-relaxed mb-8 max-w-xl mx-auto">
+        Reach out to start a conversation. No pitch decks, no commitment &mdash;
+        just two people talking about what's possible.
+      </p>
+      <a
+        href="mailto:audrey@example.com"
+        class="inline-block bg-accent text-white font-medium px-10 py-4 rounded-lg hover:bg-accent-hover transition-colors duration-300 text-lg"
+      >
+        audrey@example.com
+      </a>
+      <p class="text-text-muted text-sm mt-4">
+        Or find me at NedSpace in downtown Portland.
+      </p>
+    </div>
+  </section>
+
+</BaseLayout>
